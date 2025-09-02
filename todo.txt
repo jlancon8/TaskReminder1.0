@@ -1,0 +1,6 @@
+notif avec sons / ou pas.
+taches qui s'enlève lorsque date expiré auto (optionnel si j'ai le temps)
+thèmes
+rework style
+
+jpackage --name TaskReminder --input "C:\Users\johan\Desktop\la boucle\P\Java\TaskReminder\Taskreminder\out\artifacts\Taskreminder_jar" --main-jar Taskreminder.jar --main-class Main --type exe --module-path "C:\Users\johan\Desktop\IHM\javafx-sdk-20\lib" --add-modules javafx.controls,javafx.fxml

@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="jwebmp.jackson.datatype.jsr3101" type="repository">
+    <properties maven-id="com.jwebmp.jackson.datatype:jackson-datatype-jsr310:0.63.0.19" />
+    <CLASSES>
+      <root url="jar://$MAVEN_REPOSITORY$/com/jwebmp/jackson/datatype/jackson-datatype-jsr310/0.63.0.19/jackson-datatype-jsr310-0.63.0.19.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/jwebmp/jackson/core/jackson-databind/0.63.0.19/jackson-databind-0.63.0.19.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/jwebmp/jackson/core/jackson-annotations/0.63.0.19/jackson-annotations-0.63.0.19.jar!/" />
+      <root url="jar://$MAVEN_REPOSITORY$/com/jwebmp/jackson/core/jackson-core/0.63.0.19/jackson-core-0.63.0.19.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
